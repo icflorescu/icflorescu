@@ -6,7 +6,7 @@
     "build": "bun resume/build.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
-    "playwright": "1.65.1"
+    "@biomejs/biome": "2.6.10",
+    "playwright": "1.65.2"
   }
 }
